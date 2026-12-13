@@ -1,12 +1,12 @@
 {
  "catalog_items": 908,
- "catalog_refreshed_at": "2026-12-06T02:28:50+00:00",
- "distinct_days": 19,
- "exported_at": "2026-12-06T02:40:32+00:00",
+ "catalog_refreshed_at": "2026-12-13T09:11:52+00:00",
+ "distinct_days": 20,
+ "exported_at": "2026-12-13T09:41:26+00:00",
  "first_observation": "2026-09-09T11:54:17+00:00",
  "format": 1,
- "last_observation": "2026-12-06T02:36:06+00:00",
- "observations": 13823,
+ "last_observation": "2026-12-13T09:41:25+00:00",
+ "observations": 14588,
  "retailers": [
   "amazon_in",
   "firstcry",
