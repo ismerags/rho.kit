@@ -9946,8 +9946,8 @@ set_num,retailer,observed_at,price_inr,mrp_inr,in_stock,url
 71051,toycra,2026-11-22T01:46:39+00:00,1596.0,,1,https://toycra.com/products/lego-71051-minifigures-animals-series-28-pack-of-4-mini-figures
 71051,toycra,2026-11-29T02:42:06+00:00,1596.0,,1,https://toycra.com/products/lego-71051-minifigures-animals-series-28-pack-of-4-mini-figures
 71051,toycra,2026-11-29T02:42:07+00:00,4788.0,,0,https://toycra.com/products/lego-71051-minifigures-animals-series-28-pack-of-12-mini-figures
-71051,toycra,2026-12-13T09:32:17+00:00,1596.0,,1,https://toycra.com/products/lego-71051-minifigures-animals-series-28-pack-of-4-mini-figures
 71051,toycra,2026-12-13T09:32:17+00:00,4788.0,,0,https://toycra.com/products/lego-71051-minifigures-animals-series-28-pack-of-12-mini-figures
+71051,toycra,2026-12-13T09:32:17+00:00,1596.0,,1,https://toycra.com/products/lego-71051-minifigures-animals-series-28-pack-of-4-mini-figures
 71052,mybrickhouse,2026-09-10T09:18:14+00:00,399.0,,1,https://lego.mybrickhouse.com/products/lego-r-minifigures-series-29-mystery-box-toy-71052
 71052,mybrickhouse,2026-09-10T11:10:46+00:00,399.0,,1,https://lego.mybrickhouse.com/products/lego-r-minifigures-series-29-mystery-box-toy-71052
 71052,mybrickhouse,2026-09-10T11:34:31+00:00,399.0,,1,https://lego.mybrickhouse.com/products/lego-r-minifigures-series-29-mystery-box-toy-71052
@@ -14049,8 +14049,8 @@ set_num,retailer,observed_at,price_inr,mrp_inr,in_stock,url
 77251,toycra,2026-11-29T02:48:07+00:00,24999.0,29990.0,0,https://toycra.com/products/lego-speed-champions-formula1-all-10-sets-77242-to-77251
 77251,toycra,2026-11-29T02:48:07+00:00,2749.0,2999.0,1,https://toycra.com/products/lego-77251-speed-champions-mclaren-f1-team-mcl38-race-car-269-pieces
 77251,toycra,2026-12-13T09:38:19+00:00,24999.0,29990.0,0,https://toycra.com/products/lego-speed-champions-formula1-all-10-sets-77242-to-77251
-77251,toycra,2026-12-13T09:38:26+00:00,2749.0,2999.0,1,https://toycra.com/products/lego-77251-speed-champions-mclaren-f1-team-mcl38-race-car-269-pieces
 77251,toycra,2026-12-13T09:38:26+00:00,24999.0,29990.0,0,https://toycra.com/products/lego-speed-champions-formula1-all-10-sets-77242-to-77251
+77251,toycra,2026-12-13T09:38:26+00:00,2749.0,2999.0,1,https://toycra.com/products/lego-77251-speed-champions-mclaren-f1-team-mcl38-race-car-269-pieces
 77252,mybrickhouse,2026-09-10T09:18:14+00:00,2999.0,,1,https://lego.mybrickhouse.com/products/lego-r-speed-champions-apxgp-team-race-car-from-f1-r-the-movie-77252
 77252,mybrickhouse,2026-09-10T11:10:46+00:00,2999.0,,1,https://lego.mybrickhouse.com/products/lego-r-speed-champions-apxgp-team-race-car-from-f1-r-the-movie-77252
 77252,mybrickhouse,2026-09-10T11:34:31+00:00,2999.0,,1,https://lego.mybrickhouse.com/products/lego-r-speed-champions-apxgp-team-race-car-from-f1-r-the-movie-77252
